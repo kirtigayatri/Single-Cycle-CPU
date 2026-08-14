@@ -1,5 +1,4 @@
 # Single Cycle CPU
-### Seth Austin Harding	|	韓哈斯	｜	B06902101
 
 ## CA HW3: Verilog Implementation
 Verilog implementation of a single cycle CPU, including a driver module, a CPU module (connecting all other modules), control, adder, PC, instruction memory, registers, mux32, mux5, sign extend, ALU, and ALU control modules.
